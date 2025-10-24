@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+    <meta charset="utf-8">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <!--header + nav común a todas las páginas-->
+    <header>
+        <h1>BALONMANO BARAKALDO</h1>
+        <h2>CONTACTO</h2>
+    </header>
+    <nav>
+        <h5><a href= resultados.html>RESULTADOS</a></h5>
+        <h5><a href= noticias.html>NOTICIAS</a></h5>
+        <h5><a href= contacto.html>CONTACTO</a></h5>
+    </nav>
+    <main>
+        <section>
+            <!--Formulario de contacto-->
+            <form action="mailto:cbbarakaldo@bm.com" method="post">
+                <fieldset class="cuestionario">
+                    <legend>FORMULARIO CONTACTO</legend>
+                    Nombre y apellido:
+                    <input type="text" name="nombre" value="Nombre y apellido" size="100">
+                    Equipo:
+                    <select name="equipos" size="1" style="width:10vw">
+                        <option value="senior">Senior</option>
+                        <option value="juvenil">Juvenil</option>
+                        <option value="infantil" selected>infantil</option>
+                    </select>
+                    Email:
+                    <input type="text" name="email" value="Email" size="60">
+                    Mensaje:
+                    <textarea name="mensaje" rows="5" cols="30">Escribe aquí tu mensaje</textarea>
+                    <input type="submit" value="Enviar">
+                </fieldset>
+            </form>
+        </section>
+        <aside>
+            <!--Hipervínculo a redes sociales-->
+            <p>REDES SOCIALES</p>
+            <a href="https://www.instagram.com/cbbarakaldo"><img class="instagram" src="img/instagram.webp" alt="logo_instagram"></a>
+        </aside>
+    </main>
+    <!--footer común a todas las páginas-->
+    <footer>
+        <p>Club Balonmano Barakaldo</p>
+        <p>Vega la Punta Kalea s/n</p>
+        <p>10:00-14:00</p>
+        <p>17:00-20:00</p>
+    </footer>
+    <a href= index.html class="fijo">MENÚ PRINCIPAL</a>    
+</body>
+</html>
